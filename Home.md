@@ -14,3 +14,12 @@
 
 
 [https://www.insight-it.ru/](https://www.insight-it.ru/)
+
+
+[http://proselyte.net/how-to-become-java-developer/](http://proselyte.net/how-to-become-java-developer/)
+
+
+[https://postgrespro.ru/docs](https://postgrespro.ru/docs)
+
+
+
